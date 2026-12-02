@@ -39,8 +39,12 @@ I'm focused on learning by building real-world projects, collaborating with othe
 
 4. AIJE Community Shield
 
-- A collaborative project focused on emergency reporting and public information.
+AIJE Community Shield
 
+- Role: Frontend Developer
+- Project Type: Collaborative Team Project
+- Contribution: Developed parts of the Citizen Incident Reporting interface, including incident title input, emergency category selection, date and time fields, and manual location entry.
+- Status: Team project.
 ---
 
 🌱 Currently Growing
