@@ -31,7 +31,14 @@ I'm focused on learning by building real-world projects, collaborating with othe
   
 2. Fripet Fashion
 
-- A personal website development project.
+Fripet Fashion
+
+- Role: Full-Stack Developer
+- Project Type: Personal Project
+- Technologies: React, TypeScript, Tailwind CSS, Bolt Database
+- Status: Completed (Not Yet Deployed)
+- Description: Designed and developed a complete fashion and tailoring business storefront with an admin dashboard. The platform includes user authentication, database-backed data management, email functionality, design management, customer messages, SEO management, and analytics.
+- Key Contribution: Built the entire website, including the customer-facing storefront and administrative dashboard.
 
 3. SkillPass Africa
 
