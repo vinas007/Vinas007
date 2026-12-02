@@ -12,11 +12,12 @@ I'm focused on learning by building real-world projects, collaborating with othe
 
 🛠️ Technologies & Tools
 
-- Languages: Python, JavaScript, TypeScript, SQL
-- Frontend: React
-- Backend: Node.js
-- Tools: Git, GitHub
+- ### 🛠️ Technologies & Tools
 
+- **Languages:** Python, JavaScript, TypeScript, Go (Golang), SQL
+- **Frontend:** React
+- **Backend:** Node.js
+- **Tools:** Git, GitHub
 ---
 
 🚀 Featured Projects
