@@ -31,8 +31,6 @@ I'm focused on learning by building real-world projects, collaborating with othe
   
 2. Fripet Fashion
 
-Fripet Fashion
-
 - Role: Full-Stack Developer
 - Project Type: Personal Project
 - Technologies: React, TypeScript, Tailwind CSS, Bolt Database
