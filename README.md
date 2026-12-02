@@ -1,16 +1,60 @@
-## Hi there 👋
+Hi, I'm Okpe Emmanuel 👋
 
-<!--
-**vinas007/Vinas007** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software Developer | Learn2Earn Fellow
 
-Here are some ideas to get you started:
+I'm an aspiring software developer passionate about building practical solutions, solving problems through code, and continuously improving my technical skills.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My journey into software development began at Learn2Earn, where I started developing the mindset and skills needed to grow as a software developer.
+
+I'm focused on learning by building real-world projects, collaborating with other developers, and becoming a better problem solver.
+
+---
+
+🛠️ Technologies & Tools
+
+- Languages: Python, JavaScript, TypeScript, SQL
+- Frontend: React
+- Backend: Node.js
+- Tools: Git, GitHub
+
+---
+
+🚀 Featured Projects
+
+1. Sports Booking Code Converter
+
+- A personal project focused on converting booking codes between supported bookmakers.
+- Exploring event matching, market matching, and bookmaker integrations.
+- Status: In development.
+
+2. Fripet Fashion
+
+- A personal website development project.
+
+3. SkillPass Africa
+
+- A collaborative project focused on helping young people showcase their practical skills and connect with opportunities.
+
+4. AIJE Community Shield
+
+- A collaborative project focused on emergency reporting and public information.
+
+---
+
+🌱 Currently Growing
+
+- Strengthening my Python and JavaScript fundamentals.
+- Improving my TypeScript and React skills.
+- Developing backend applications with Node.js.
+- Building practical projects and improving my software engineering workflow.
+
+---
+
+🤝 Let's Connect
+
+- GitHub: "@Vinas007" (https://github.com/Vinas007)
+- Email: talk2nuel007@gmail.com
+
+---
+
+Building. Learning. Improving. One project at a time.
