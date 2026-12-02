@@ -22,12 +22,13 @@ I'm focused on learning by building real-world projects, collaborating with othe
 
 🚀 Featured Projects
 
-1. Sports Booking Code Converter
+ 1. Sports Booking Code Converter
 
-- A personal project focused on converting booking codes between supported bookmakers.
-- Exploring event matching, market matching, and bookmaker integrations.
-- Status: In development.
-
+- Type: Personal Software Development Project
+- Technologies: TypeScript, React, Node.js
+- Status: In Development
+- Building a platform that aims to convert booking codes between supported bookmakers through event and market matching.
+  
 2. Fripet Fashion
 
 - A personal website development project.
