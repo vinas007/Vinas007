@@ -35,7 +35,12 @@ I'm focused on learning by building real-world projects, collaborating with othe
 
 3. SkillPass Africa
 
-- A collaborative project focused on helping young people showcase their practical skills and connect with opportunities.
+SkillPass Africa
+
+- Role: Backend Developer – Collaborative Team Project
+- Technologies: TypeScript, Supabase
+- Contribution: Worked on the mentor skill-verification feature, including database type integration, verification records, verification statuses, and public skill-verification functionality. Also participated in resolving Git merge conflicts while integrating feature development with the main branch.
+- Project Goal: A digital skills passport platform designed to help individuals demonstrate practical skills and access opportunities.
 
 4. AIJE Community Shield
 
